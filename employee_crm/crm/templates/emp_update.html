@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>Employee update Form</h2>
+    <form action="" method="post">
+        {%csrf_token%}
+        <label for="">name</label>
+        <input type="text" name="username" value="{{emp_data.name}}">
+
+        <label for="">role</label>
+        <input type="text" name="userrole" id="" value="{{emp_data.role}}">
+
+        <label for="">place</label>
+        <input type="text" name="userplace" value="{{emp_data.place}}">
+
+        <label for="">salary</label>
+        <input type="text" name="usersalary" id="" value="{{emp_data.salary}}">
+
+        <button type="submit">Update Employee</button>
+    </form>
+</body>
+</html>

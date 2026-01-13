@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Employee add Form</h1>
+
+    <form action="" method="post">
+        {%csrf_token%}
+        <label for="">name</label>
+        <input type="text" name="username">
+
+        <label for="">role</label>
+        <input type="text" name="userrole" id="">
+
+        <label for="">place</label>
+        <input type="text" name="userplace">
+
+        <label for="">salary</label>
+        <input type="text" name="usersalary" id="">
+
+        <button type="submit">Add Employee</button>
+    </form>
+</body>
+</html>

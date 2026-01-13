@@ -1,0 +1,29 @@
+"""
+URL configuration for employee_crm project.
+
+The `urlpatterns` list routes URLs to views. For more information please see:
+    https://docs.djangoproject.com/en/5.2/topics/http/urls/
+Examples:
+Function views
+    1. Add an import:  from my_app import views
+    2. Add a URL to urlpatterns:  path('', views.home, name='home')
+Class-based views
+    1. Add an import:  from other_app.views import Home
+    2. Add a URL to urlpatterns:  path('', Home.as_view(), name='home')
+Including another URLconf
+    1. Import the include() function: from django.urls import include, path
+    2. Add a URL to urlpatterns:  path('blog/', include('blog.urls'))
+"""
+from django.contrib import admin
+from django.urls import path
+from crm.views import CreateemployeeView,EmployeelistView,EmployeeUpdateView,EmployeedeleteView,EmployeeretreiveView,UserregistrationView
+
+urlpatterns = [
+    path('admin/', admin.site.urls),
+    path('add_employee/',CreateemployeeView.as_view()),
+    path('employee_list/',EmployeelistView.as_view()),
+    path('employee_update/<int:pk>',EmployeeUpdateView.as_view()),
+    path('employee_delete/',EmployeedeleteView.as_view()),
+    path('emp_retreive/<int:pk>',EmployeeretreiveView.as_view()),
+    path('register/',UserregistrationView.as_view())
+]

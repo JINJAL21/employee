@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>List Work Form</h1>
+
+    <table style="text-align: center;" >
+
+        <tr style="text-align: center;">
+            <th>Batch</th>
+            <th>Title</th>
+            <th>Remarks</th>
+            <th>Tommorows_topic</th>
+            <th>Verified</th>
+            
+        </tr>
+
+        {% for d in data %}
+        <tr style="text-align: center;">
+            <td>{{d.batch}}</td>
+            <td>{{d.title}}</td>
+            <td>{{d.remarks}}</td>
+            <td>{{d.tommorows_topic}}</td>
+            <td>{{d.verified}}</td>
+        
+        </tr>
+        {% endfor%}
+
+    </table>
+</body>
+</html>
